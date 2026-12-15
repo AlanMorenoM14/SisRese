@@ -12,6 +12,8 @@ Plataforma Full-Stack empresarial (**FastAPI + PostgreSQL 16 + Redis 7 + React 1
 ## Documentación
 
 - Consulta la especificación completa de arquitectura, contratos de API, esquema de datos y backlog en [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+- Consulta el estándar oficial de QA, *Quality Gates* de merge y catálogo de casos de prueba por Issue en [`docs/QA_STANDARD.md`](docs/QA_STANDARD.md).
+- Utiliza la plantilla de dictamen QA en [`docs/templates/QA_REPORT_TEMPLATE.md`](docs/templates/QA_REPORT_TEMPLATE.md).
 
 ## Flujo de Trabajo Git
 
