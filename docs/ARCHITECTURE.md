@@ -333,17 +333,3 @@ WHERE (status = 'CONFIRMED');
   * `backend/tests/e2e/test_concurrency_stress.py`
 
 ---
-
-## 9. Instrucciones de Inicialización para el Agente
-
-Ejecuta los siguientes pasos iniciales en orden y detente antes de implementar la lógica de negocio de la Issue #1 para permitir una revisión inicial:
-
-1. **Scaffolding del Monorepo:** Crea la estructura exacta de directorios definida en la **Sección 4** (`backend/`, `frontend/`, `docs/`, `.github/`).
-2. **Configuración de Infraestructura y CI:**
-   * Genera `backend/pyproject.toml` con todas las dependencias y reglas de `ruff`, `mypy` y `pytest` (`asyncio_mode = "auto"`).
-   * Genera `frontend/package.json` con React 19, TypeScript, Vite, Tailwind CSS, shadcn/ui dependencies, TanStack Query, Lucide React, Vitest, Testing Library y MSW.
-   * Genera `docker-compose.yml` en la raíz levantando `postgres`, `redis`, `backend` y `frontend` con *healthchecks*.
-   * Genera `.github/workflows/backend-ci.yml` y `.github/workflows/frontend-ci.yml`.
-   * Guarda este documento como `docs/ARCHITECTURE.md`.
-3. **Creación de Issues en GitHub:** Si tienes acceso a herramientas de GitHub/CLI (`gh issue create`), crea las **6 Issues** detalladas en la **Sección 8** exactamente con sus títulos, criterios de aceptación y pruebas requeridas; de lo contrario, genera `docs/BACKLOG.md` con las 6 plantillas listas para copiar.
-4. **Confirmación:** Presenta un resumen de los archivos creados y espera confirmación para crear la rama `feature/issue-1-base-availability` y comenzar con la **Issue #1**.
